@@ -25,4 +25,6 @@ If a user wanted to log multiple types of exercise in one workout (such as Bob t
 
 Added in new tables so that a user can have multiple exercises on one workout (for Bob's triathlon). We also added the following tables; UserGroups, TrainingGroups, Users, Goals, TimeGoals, WeightGoals, DistanceGoals, RaceLog, Races, Events, and Cardio.
 
+The tables for TimeGoals, WeightGoals and DistanceGoals have been specifically added to meet user story #5 for Alice who wants to set a time goal for exercise and specific workouts.
+
 This fixes the issue in the first database schema as well as adding in the capability for necessary features described in our user stories and the project specification.
