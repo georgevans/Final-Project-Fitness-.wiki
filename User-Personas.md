@@ -1,0 +1,80 @@
+# User Personas
+
+This page contains information about the 4 user personas for whom we are designing this fitness tracker.
+
+## Alice
+
+### Context and role:
+- 38 year old
+- Office Worker
+- Walks and does yoga for fitness
+- Hasn't got a specific goal
+- Uses her phone for everything
+- Expects apps to be simple
+
+### Pain points
+- No reliable way of knowing whether she's actually been consistent week to week with gym
+- She finds most apps overwhelming, full of features she doesn't need
+- Doesn't want to spend time manually entering lots of data
+
+### Goals and Success
+- She wants a simple view of how active she's been over time and reminders
+- Wants to log workouts like a 30 minute walk
+- Get a clear picture of her week in under a minute
+- Appreciate being able to sync to her smartwatch
+
+### Constraints and non-goals
+- No interest in competitions, leader boards or group training
+- She doesn't want to share her data with anyone
+- Performance metrics beyond basic duration and frequency are not relevant to her
+
+## Bob
+
+### Context & Role:
+- Bob, age 34, secondary school PE teacher
+- Trains 5x weekly
+- Entered his first triathlon which is 6 months away
+- Balances his job and coaching duties alongside personal training goals
+
+### Pain Points:
+- Manually logging workouts on a spreadsheet is too time-consuming
+- Hard to see progress of all three sports (cycling, swimming, running) at once
+- No notification system in place as often forgets after teaching
+
+### Goals & Success:
+- Complete first triathlon within target time
+- Progress charts showing improvement over course of training with practice test results to use for comparison
+- Training plan covering all three sports which can be seen at the same time
+
+### Constraints & Non-Goals:
+- Limited time for training due to job
+- Prefers mobile access
+- Does not want diet plans
+
+## Jed
+
+### Context & Role
+- Certified personal trainer managing multiple clients with varied fitness goals. 
+- Uses the system to monitor performance data and adjust exercise targets based on client progress.
+
+### Goals & Success
+- View historical performance data per client and per exercise
+- Identify trends in strength or endurance over time
+- Update target weights for upcoming sessions
+- Ensure targets are realistic, progressive, and data-driven
+
+### Pain Points
+- Manually calculating progression between sessions
+- Switching between multiple client records
+- Inconsistent or missing historical data
+- At the moment: Relies on spreadsheets or memory to adjust weights
+
+### Constraints & Non-Goals
+- Limited time between client sessions
+- Needs quick access during live training
+- Must avoid incorrect target adjustments
+
+#### Non-Goals
+- Does not need advanced social features
+- Does not require competition tracking tools
+- Not focused on casual fitness summaries
