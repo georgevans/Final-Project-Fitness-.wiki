@@ -34,3 +34,9 @@ input { type = InputType.number; placeholder = "Reps per set" }
 ```
 
 This "reps per set" option has been implemented temporarily over the end goal (which is to have a + button to add a unique rep count and weight per set which will require adding an additional form. This added complexity isn't relevant to the sprint 1 (which focuses on just logging activity and seeing results) so we have decided to abstract it for now and just have a "reps per set" option and assume the same weight for each set. 
+
+```Kotlin
+get("/add-workout/{workout_id}/add-exercise/{exercise_id}") 
+```
+
+The above line shows how we plan on using this id and exercise id later. By using 1 as a placeholder we can ensure we stay focused on just the first sprint goal.
