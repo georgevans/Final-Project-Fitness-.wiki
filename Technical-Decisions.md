@@ -26,3 +26,11 @@ get("/add-workout") {
 }
 ```
 The a tag line (whilst not complete) gives room for adding multiple exercise types to a workout. We did not directly implement this yet as in sprint 1 we are just focused on casual users like Sarah who will only need to log casual exercise of one type (hence the 1 used as a placeholder for what will eventually replaced by a workout_id and a exercise_id respectfully). By adding in these placeholder we can develop the basic function of adding a workout before implementing more complex features (like multi-exercise workouts).
+
+### Adding sets to weight exercises
+
+```Kotlin
+input { type = InputType.number; placeholder = "Reps per set" }
+```
+
+This "reps per set" option has been implemented temporarily over the end goal (which is to have a + button to add a unique rep count and weight per set which will require adding an additional form. This added complexity isn't relevant to the sprint 1 (which focuses on just logging activity and seeing results) so we have decided to abstract it for now and just have a "reps per set" option and assume the same weight for each set. 
