@@ -1,0 +1,28 @@
+# Technical Decisions
+
+This page just briefly explains certain design choices in the codebase and why they were made in relation to user stories and personas.
+
+## Sprint 1
+
+### Adding exercises
+
+```Kotlin
+get("/add-workout") { 
+ call.respondHtml {
+  head {
+   title { +"Add Workout"}
+  }
+  body {
+   div {
+    h1 { +"Add Workout" }
+    input {
+     type = InputType.text
+     placeholder = "Workout Name"
+    }
+    a(href="/add-workout/1/add-exercise/1") { +"Add Exercise to workout"} 
+   }
+  }
+ }
+}
+```
+The a tag line (whilst not complete) gives room for adding multiple exercise types to a workout. We did not directly implement this yet as in sprint 1 we are just focused on casual users like Sarah who will only need to log casual exercise of one type (hence the 1 used as a placeholder for what will eventually replaced by a workout_id and a exercise_id respectfully). By adding in these placeholder we can develop the basic function of adding a workout before implementing more complex features (like multi-exercise workouts).
