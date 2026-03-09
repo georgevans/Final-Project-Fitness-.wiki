@@ -40,3 +40,34 @@ get("/add-workout/{workout_id}/add-exercise/{exercise_id}")
 ```
 
 The above line shows how we plan on using this id and exercise id later. By using 1 as a placeholder we can ensure we stay focused on just the first sprint goal.
+
+### Saving workouts as object
+
+Before sending the users workout data to the server to be added to the database we first need it in an easy to read format. Making sure the inputs are null safe before sending to the server is critical for ensuring the database isn't polluted with null inputs and we don't get issues with strings being inputted into integer inputs.
+
+To avoid this we added in null protections to the inputs:
+```kotlin
+function getInputVal(id) {
+                                    const element = document.getElementById(id);
+                                    if (!element) { alert(id + ' not found'); return null; }
+                                    const value = element.value.trim();
+                                    if (!value || value === '') {
+                                        alert(id + ' cannot be empty');
+                                    }
+                                    return value;
+                                }
+
+                                function safeInt(value, fieldName) { 
+                                    const parsed = parseInt(val2);
+                                    if (isNaN(parsed)) { alert(fieldName + ' must be a whole number'); return null; }
+                                    return parsed;
+                                }
+
+                                function safeFloat(value, fieldName) {
+                                    const parsed = parseFloat(value); 
+                                    if (isNaN(parsed)) { alert(fieldName + ' must be a number'); return null; }
+                                    return parsed;
+                                }
+```
+
+This code in the Routing.kt file makes sure each input both exists and is of the right type. 
