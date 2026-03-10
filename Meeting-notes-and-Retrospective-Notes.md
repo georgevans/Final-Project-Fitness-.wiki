@@ -18,6 +18,8 @@ Responsibilites from Decisions:
 - Action to be taken:
 - Updates(from previous meeting):
 
+Unresolved issues: 
+
 
 
 ## Product owner Meeting 1 - 02/03/26
