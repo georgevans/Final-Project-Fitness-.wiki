@@ -1,15 +1,15 @@
 # Meeting notes
 ### Format
-Date:
-Location:
-Meeting Purpose:
-Attendance:
-Issues Covered:
-Responsibilites from Decisions:
- -Decision:
- -Who's Responsible:
- -Action to be taken:
-Updates(from previous meeting):
+> Date:
+> Location:
+> Meeting Purpose:
+> Attendance:
+> Issues Covered:
+> Responsibilites from Decisions:
+> > Decision:
+> >  Who's Responsible:
+> >  Action to be taken:
+> Updates(from previous meeting):
 
 
 ## Product owner Meeting 1 - 02/03/26
