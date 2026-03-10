@@ -26,12 +26,12 @@ Boolean variables should also sound like questions:
 
 ### Functions
 
-**Rule:** camelCase starting with verb
+**Rule:** underscores_between_each_word starting with verb
 
 Good example:
 ```Kotlin
-fun calculateTotalCalories()
-fun validateUserInput()
+fun calculate_total_calories()
+fun validate_user_input()
 ```
 
 Bad example:
