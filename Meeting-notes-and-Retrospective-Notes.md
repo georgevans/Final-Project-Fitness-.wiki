@@ -1,16 +1,18 @@
 # Meeting notes
 
-## Format
+## Product owner Meeting 1
+Date: 02/03/26
 
-Date:
+Location: Bragg 2.07
 
-Location:
+Meeting Purpose: In this first meeting we discussed expectations of the project with our product owner.
 
-Meeting Purpose:
-
-Attendance:
+Attendance: 4/4 team members 
 
 Issues Covered:
+- The database schema we initially designed. We will use the feedback to inform our decisions relating to the database schema. 
+- Expectations of the UI. We are at the stage where we need to look at creating some UI wireframes for our first few sprint goals so we made sure to get information on expectations of the UI which will help in informing our design decisions later.
+
 
 Responsibilites from Decisions:
 - Decision
@@ -21,14 +23,6 @@ Responsibilites from Decisions:
 Unresolved issues: 
 
 
-
-## Product owner Meeting 1 - 02/03/26
-
-In this first meeting we discussed expectations of the project with our product owner. 
-
-We spoke about:
-- The database schema we initially designed. We will use the feedback to inform our decisions relating to the database schema. 
-- Expectations of the UI. We are at the stage where we need to look at creating some UI wireframes for our first few sprint goals so we made sure to get information on expectations of the UI which will help in informing our design decisions later.
 
 # Retrospective Notes
 
