@@ -1,15 +1,22 @@
-Editing Actual Code
-***
-## Pull Request & Integration
+This is to ensure that we follow a standard when completing work.
 
-• Opened as a PR (not pushed directly to main).
-• At least one teammate reviewed it.
-• Reviewer confirmed:
-> • Code is understandable.
-> • It meets the DoD.
-> • It doesn’t break existing functionality.
-> • PR builds and runs after merge
+## Editing Actual Code(ALWAYS BRANCH)
 
-After Every Meeting
-***
-* Add and fill out Minutes Template on Wiki
+### how to branch:
+
+In terminal
+
+git checkout main
+
+git pull origin main
+
+git checkout -b html/signup-survey
+
+From source control
+
+<img width="245" height="150" alt="Screenshot 2026-03-10 at 8 18 58 PM" src="https://github.com/user-attachments/assets/61a94f8e-9aa8-4bec-b3d7-2a7eafabd9f9" />
+
+Add title and description
+
+
+
