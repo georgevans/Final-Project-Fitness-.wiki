@@ -109,7 +109,7 @@ This page contains information about the 4 user personas for whom we are designi
 
 ### Constraints and Non-Goals
 
-* Needs clear summaries rather than complex statistics
+* Needs clear yet informative summaries rather than complex statistics
 
 * Not interested in competition tracking
 
