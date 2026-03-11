@@ -46,6 +46,7 @@ This page contains information about the 4 user personas for whom we are designi
 - Progress charts showing improvement over course of training with practice test results to use for comparison
 - Training plan covering all three sports which can be seen at the same time
 - Open to competitive leaderboards
+- Would like new route suggestions as he gets bored of old ones
 - Smartwatch capability
 
 ### Constraints & Non-Goals:
