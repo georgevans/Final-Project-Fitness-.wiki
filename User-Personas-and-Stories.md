@@ -116,3 +116,32 @@ This page contains information about the 4 user personas for whom we are designi
 * Does not need advanced coaching features
 
 * Not focused on managing multiple clients
+
+
+## Cody
+
+### Context and role:
+* 22 year old
+* University student
+* Recently started going to the gym
+* Wants to improve general fitness and strength
+* Has limited experience with weight training
+* Uses fitness apps on their phone while at the gym
+* Expects the app to clearly tell them what exercises to do
+
+### Pain points
+* Doesn't always know what exercises to perform during a workout
+* Unsure what weight they should be lifting for each exercise
+* Often forgets what they lifted in previous sessions
+* Gym programmes online can be confusing or too advanced
+
+### Goals and Success
+* Wants a clear weekly workout programme to follow
+* Wants to see exercises, rep ranges, and target weights for each workout
+* Wants to log the weight and reps completed during each session
+* Wants to see previous workouts so they can try to improve each time
+
+### Constraints and non-goals
+* Not interested in advanced analytics or detailed performance metrics
+* Does not need smartwatch integration or endurance tracking
+* Does not want complex features that make the app harder to use
