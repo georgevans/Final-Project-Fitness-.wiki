@@ -36,3 +36,15 @@ This form directly supports our first sprint goal as it allows users to sign up 
     </body>
 </html>
 ```
+
+### Default path
+
+In sprint 1 the focus is on alice (our casual user). We can assume that most people regularly accessing the site will have an account and expect to be logged in. During the development of sprint one however we want to focus on simple function before we add in features like user sessions and cookies. So for now we plan on just routing all traffic to the site to the /signup page:
+
+```python
+@app.get("/")
+async def root():
+    return RedirectResponse(url="/signup")
+```
+
+This allows us to later add in checks that could see if a user has an account then check if they are logged in, if they are then the site could load /home instead of /signup.
