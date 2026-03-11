@@ -81,7 +81,7 @@ This page contains information about the 4 user personas for whom we are designi
 - Does not require competition tracking tools
 - Not focused on casual fitness summaries
 
-## Ted
+## Mike
 
 ### Context & Role
 
