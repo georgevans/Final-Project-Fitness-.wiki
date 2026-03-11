@@ -4,6 +4,18 @@ There should already be a sprint goal for what you are trying to implement.
 
 However if not create one!
 
+Checklist:
+
+1. Make Sprint
+
+2. Branch then Pull Request
+
+3. Get someone to review/test code
+
+4. Explain technical decisions on git
+
+5. Done!
+
 ## Editing Actual Code
 
 ALWAYS BRANCH!
