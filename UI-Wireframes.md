@@ -4,8 +4,6 @@
 
 For this sprint we focused on the most basic features (which mostly fit our casual user Sarah) so in designing this wireframe we made sure to keep it as simple as possible. She should be able to log an activity in as few clicks as possible. To achieve this we made sure not to overwhelm the user with input fields (more advanced features can be added in later sprints) and only ask for the essential like type, duration, difficulty and calories burned. 
 
-NOTE: We do not have a functioning log in and sign up at this point so will need to make a dummy test account for development and testing.
-
 ### Page breakdown
 
 #### Home page
