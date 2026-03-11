@@ -78,3 +78,41 @@ This page contains information about the 4 user personas for whom we are designi
 - Does not need advanced social features
 - Does not require competition tracking tools
 - Not focused on casual fitness summaries
+
+## Ted
+
+### Context & Role
+
+* 26 year old
+* Works in finance
+* Optimizes every aspect of his health in terms of recovery and training
+
+### Goals & Success
+
+* Can make own workout plan
+
+* Track sleep and recovery metrics from wearable devices
+
+* Monitor how recovery affects workout performance
+
+* Adjust training intensity based on recovery levels
+
+* Reduce risk of overtraining or fatigue
+
+### Pain Points
+
+* Sleep data and workout data are stored in separate apps
+
+* Difficult to connect recovery with training performance
+
+* At the moment: Makes training decisions based on guesswork
+
+### Constraints and Non-Goals
+
+* Needs clear summaries rather than complex statistics
+
+* Not interested in competition tracking
+
+* Does not need advanced coaching features
+
+* Not focused on managing multiple clients
