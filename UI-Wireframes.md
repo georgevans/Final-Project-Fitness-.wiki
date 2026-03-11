@@ -1,6 +1,6 @@
 # UI Wireframes
 
-## Sprint 1 - "Users can record and review physical activity"
+## Sprint 1 - "User can successfully log in or sign up and record an activity"
 
 For this sprint we focused on the most basic features (which mostly fit our casual user Sarah) so in designing this wireframe we made sure to keep it as simple as possible. She should be able to log an activity in as few clicks as possible. To achieve this we made sure not to overwhelm the user with input fields (more advanced features can be added in later sprints) and only ask for the essential like type, duration, difficulty and calories burned. 
 
