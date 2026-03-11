@@ -36,6 +36,8 @@ Issues Covered:
 * Divided project brief into sub-tasks based on pages from UI framework
 * Choose to start with sprint goal #1 which is allowing a user to login/signup. This is because it seemed like a good place to begin with, as it's the first encounter for a user on the website.
 * Decided to have a short survey after the sign up page which will ask a user about what activity they are interested in and physical fitness level in order to tailor the website towards their interest/level. 
+* Planned to use Kanban board to keep track of which tasks need doing, which tasks are in the process of being done and which tasks are done. This way all team members can actively see what is being done to avoid any confusion and improve tea effectiveness 
+* We will use comments/edits on each task on board to summarise what we have done to improve documentation and clarification to team 
 
 Responsibilites from Decisions:
 - Decision
