@@ -6,13 +6,17 @@ However if not create one!
 
 Checklist:
 
-1. Make Sprint
+1. Select Sprint
 
-2. Branch then Pull Request
+2. Create Branch ```git checkout -b feature/your-feature-name```
 
-3. Get someone to review/test code
+3. Develop your feature. Make sure you use the coding standards in the wiki.
 
-4. Explain technical decisions on git
+4. Write unit tests and use ```pytest tests/``` to run them. If all pass then create a pull request
+
+3. Get someone else to review your pull request (check tests and code standards) before merging to main
+
+4. Explain technical decisions on git (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
 
 5. Done!
 
