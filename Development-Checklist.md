@@ -16,7 +16,7 @@ Checklist:
 
 3. Get someone else to review your pull request (check tests and code standards) before merging to main
 
-4. Explain technical decisions on git (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
+4. Explain technical decisions on the wiki in the "Technical Decisions" file (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
 
 5. Done!
 
