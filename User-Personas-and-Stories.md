@@ -130,6 +130,21 @@ So that I can see where my strengths/weaknesses lie across all three sports and 
 - Does not require competition tracking tools
 - Not focused on casual fitness summaries
 
+### Stories
+
+** Story 1
+
+As a personal trainer,
+I can view a client’s historical weight performance for a specific exercise,
+So that I can adjust their next session’s target weight accurately and progressively
+
+** Story 2
+
+As a personal trainer,
+I can update a client’s target weight directly within their exercise plan,
+So that their session remains aligned with their progress and training goals.
+
+
 ## Mike
 
 ### Context & Role
