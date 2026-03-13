@@ -94,13 +94,11 @@ As a competitive athlete
 I can create a training programme to schedule workouts for swimming, cycling and running across a set time
 So that I can follow a structured plan towards my triathlon
 
-** Story 2
+**Story 2**
 
 As a competitive athlete
 I can log details of each completed workout and view a visual summary of my progress over time
 So that I can see where my strengths/weaknesses lie across all three sports and adjust my training plan accordingly if I am falling behind on a target
-
-
 
 ## Jed
 
@@ -132,17 +130,23 @@ So that I can see where my strengths/weaknesses lie across all three sports and 
 
 ### Stories
 
-** Story 1
+**Story 1**
 
 As a personal trainer,
 I can view a client’s historical weight performance for a specific exercise,
 So that I can adjust their next session’s target weight accurately and progressively
 
-** Story 2
+**Story 2**
 
 As a personal trainer,
 I can update a client’s target weight directly within their exercise plan,
 So that their session remains aligned with their progress and training goals.
+
+**Story 3**
+
+As a trainer,
+I can add a new client to my account,
+So that I can manage their training.
 
 
 ## Mike
@@ -183,24 +187,41 @@ So that their session remains aligned with their progress and training goals.
 
 * Not focused on managing multiple clients
 
-** Story 1
+** Story 1 **
 
-As a new lifter,
-I can receive suggested workout programmes,
-So that I know what exercises to do.
+As an advanced lifter,
+I can create my own workout programme,
+So that I can train in a way that matches my goals.
 
-** Story 2 
+** Story 2 **
 
-As a new lifter,
-I can view a simple workout layout with exercises, reps, and target weights,
-So that I do not feel overwhelmed.
+As an advanced lifter,
+I can add and remove exercises from my programme,
+So that I can customise each workout.
 
-** Story 3 
+** Story 3 **
 
-As a new lifter,
-I can log my workout after finishing it,
-So that I can keep track of my progress.
+As an advanced lifter,
+I can log the weight and reps for each set,
+So that I can track my performance accurately.
 
+** Story 4 **
+
+As an advanced lifter,
+I can view detailed graphs of my strength progression,
+So that I can analyse my training over time.
+
+**Story 5**
+
+As an advanced lifter,
+I can view recovery data such as sleep,
+So that I can understand how recovery affects my performance.
+
+**Story 6**
+
+As an advanced lifter,
+I can compare recent sessions with older sessions,
+So that I can identify trends in my lifting progress.
 
 ## Cody
 
@@ -232,19 +253,19 @@ So that I can keep track of my progress.
 
 ### Stories
 
-** Story 1
+** Story 1 **
 
 As a new lifter,
 I can receive suggested workout programmes,
 So that I know what exercises to do.
 
-** Story 2
+** Story 2 **
 
 As a new lifter,
 I can view a simple workout layout with exercises, reps, and target weights,
 So that I do not feel overwhelmed.
 
-** Story 3
+** Story 3**
 
 As a new lifter,
 I can log my workout after finishing it,
