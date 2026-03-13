@@ -28,6 +28,42 @@ This page contains information about the 4 user personas for whom we are designi
 - She doesn't want to share her data with anyone
 - Performance metrics beyond basic duration and frequency are not relevant to her
 
+### Stories
+**Story 1**
+
+As a casual user,
+I can log a walk by entering type, duration and date
+So that I have a record of my exercise over time without having to fill in complex details
+
+**Story 2**
+
+As a casual user,
+I can view a summary of my activity over the past week or month
+So that I can quickly see whether I've been consistent
+
+**Story 3**
+
+As a Casual User,
+I can connect my smartwatch or fitness tracker to the site and have my activies sync
+so that I don't have to manually log every walk or workout
+
+**Story 4**
+
+As a casual User
+I can view a simple visual summary of how active I've been over the past week
+So that I can quickly see if i'm maintaining a consistent healthy routine wihtout being overwhelmed with detailed performance data.
+
+**Story 5**
+
+As a casual user,
+I can set a basic weekly activity goal such as a target number of active days or minutes of exercise,
+So that I have a gentle benchmark to work towards without committing to a structured training programme.
+
+
+
+
+
+
 ## Bob
 
 ### Context & Role:
