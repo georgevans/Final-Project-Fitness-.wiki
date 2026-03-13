@@ -22,3 +22,7 @@ If the user clicks the add exercise button they are taken to this page that allo
 ### First sketch
 ![IMG_7715](https://github.com/user-attachments/assets/87efd93a-e43c-405c-a118-afc2a9658702)
 
+### Second Sketch
+![2850ProjFinal](https://github.com/user-attachments/assets/17548499-49ac-45f7-b13a-1f2c623c68e5)
+
+
