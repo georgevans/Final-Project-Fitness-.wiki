@@ -60,10 +60,6 @@ I can set a basic weekly activity goal such as a target number of active days or
 So that I have a gentle benchmark to work towards without committing to a structured training programme.
 
 
-
-
-
-
 ## Bob
 
 ### Context & Role:
@@ -89,6 +85,22 @@ So that I have a gentle benchmark to work towards without committing to a struct
 - Limited time for training due to job
 - Prefers mobile access
 - Does not want diet plans
+
+### Stories
+
+**Story 1**
+
+As a competitive athlete
+I can create a training programme to schedule workouts for swimming, cycling and running across a set time
+So that I can follow a structured plan towards my triathlon
+
+** Story 2
+
+As a competitive athlete
+I can log details of each completed workout and view a visual summary of my progress over time
+So that I can see where my strengths/weaknesses lie across all three sports and adjust my training plan accordingly if I am falling behind on a target
+
+
 
 ## Jed
 
