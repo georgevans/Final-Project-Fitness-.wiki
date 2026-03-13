@@ -183,6 +183,24 @@ So that their session remains aligned with their progress and training goals.
 
 * Not focused on managing multiple clients
 
+** Story 1
+
+As a new lifter,
+I can receive suggested workout programmes,
+So that I know what exercises to do.
+
+** Story 2 
+
+As a new lifter,
+I can view a simple workout layout with exercises, reps, and target weights,
+So that I do not feel overwhelmed.
+
+** Story 3 
+
+As a new lifter,
+I can log my workout after finishing it,
+So that I can keep track of my progress.
+
 
 ## Cody
 
@@ -211,3 +229,23 @@ So that their session remains aligned with their progress and training goals.
 * Not interested in advanced analytics or detailed performance metrics
 * Does not need smartwatch integration or endurance tracking
 * Does not want complex features that make the app harder to use
+
+### Stories
+
+** Story 1
+
+As a new lifter,
+I can receive suggested workout programmes,
+So that I know what exercises to do.
+
+** Story 2
+
+As a new lifter,
+I can view a simple workout layout with exercises, reps, and target weights,
+So that I do not feel overwhelmed.
+
+** Story 3
+
+As a new lifter,
+I can log my workout after finishing it,
+So that I can keep track of my progress.
