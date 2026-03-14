@@ -191,27 +191,27 @@ This page contains information about the 4 user personas for whom we are designi
 
 **Story 1**
 
-As an advanced lifter,
-I can create my own workout programme,
-So that I can train in a way that matches my goals.
+* As an advanced lifter,
+* I can create my own workout programme,
+* So that I can train in a way that matches my goals.
 
 **Story 2**
 
-As an advanced lifter,
-I can add and remove exercises from my programme,
-So that I can customise each workout.
+* As an advanced lifter,*
+* I can add and remove exercises from my programme,
+* So that I can customise each workout.
 
 **Story 3**
 
-As an advanced lifter,
-I can log the weight and reps for each set,
-So that I can track my performance accurately.
+* As an advanced lifter,
+* I can log the weight and reps for each set,
+* So that I can track my performance accurately.
 
 **Story 4**
 
-As an advanced lifter,
-I can view detailed graphs of my strength progression,
-So that I can analyse my training over time.
+* As an advanced lifter,
+* I can view detailed graphs of my strength progression,
+* So that I can analyse my training over time.
 
 **Story 5**
 
