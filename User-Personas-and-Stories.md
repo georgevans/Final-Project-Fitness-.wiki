@@ -90,9 +90,9 @@ This page contains information about the 4 user personas for whom we are designi
 
 **Story 1**
 
-* As a competitive athlete****
-* I can create a training programme to schedule workouts for swimming, cycling and running across a set time****
-* So that I can follow a structured plan towards my triathlon****
+* As a competitive athlete
+* I can create a training programme to schedule workouts for swimming, cycling and running across a set time
+* So that I can follow a structured plan towards my triathlon
 
 **Story 2**
 
