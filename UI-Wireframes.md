@@ -27,6 +27,84 @@ If the user clicks the add exercise button they are taken to this page that allo
 
 ### Page Breakdown
 
+**Advanced Capabilites - Red pages**
+**Core System - Black/Green pages**
+
+#### Login
+
+* Users can login to existing accounts
+
+#### Sign Up
+
+* Users can sign up.
+* Additional Feature: Complete a survey to cater web app to specific needs
+
+#### Cardio
+
+* Users can lock walks/runs/cycles/swims with duration and distance
+* Additional feature: Import metrics from smartwatch
+
+#### Competitions
+
+* Users can see upcoming competitions
+* Users can see personal bests in cardio based events
+* Users can see historical visual data on how there paced has changed over time(useful for noticing improvements)
+* Users can see previous race results
+
+#### Programme(Simple)
+
+* Users can see curent workout plan details and log as complete and duration(day, weight, reps, sets)
+* Additional Feature: Import workout from workout library
+
+#### Create workout
+
+* Users can create workout plans and it will add to the current plan
+
+#### History 
+
+* Users can see durations of weekly/monthly duration of exercises and different types of exercises
+* Users can see record of past exercises with details and can search/filter
+* Users can set goals
+
+#### Programme(Advanced)
+
+* Users can see specific sets and the suggested reps based on predictive algorithm.
+* Users can set the amount of reps on each set
+* Users can check progress
+* Users can log workout
+
+#### Progress
+
+* Users can see historical data visually showing improvements of strength(muscle group specific) over time
+
+#### Programme Library
+
+* Users can import pre-built programmes if they dont know where to start in terms of exercises
+
+#### Recovery
+
+* Users can check sleep metrics from smartwatch.
+
+#### Routes
+
+* Users can see routes completed and new routes as sometimes going the same route multiple times a week can be discouraging/boring.
+
+#### Groups
+
+* Users can compete in groups with others to challenge themselves
+
+#### Trainers
+
+* Trainers can add new clients
+* Trainers can see different clients and edit their workout plan
+
+#### 
+
+
+
+
+
+
 
 
 
