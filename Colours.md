@@ -9,3 +9,7 @@ Colours chosen:
 - Dark wine - 81171B
 - Black cherry - 540804
 - Charcoal - 3B3738
+
+# Accessibility
+
+When choosing the colour palette we also considered readability and accessibility.The colours provide enough contrast between text and background elements, which helps ensure that the interface remains easy to read.Following WCAG accessibility recommendations means users can clearly see important elements such as buttons, headings, and navigation.Using darker colours like Charcoal for text and lighter colours like Toasted Almond for backgrounds helps improve visibility and overall usability.
