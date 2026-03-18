@@ -8,12 +8,13 @@ NEEDS DOING
 
 ### /
 
+```
 def test_signup_page_returns_200():
     response = client.get("/signup")
     assert response.status_code == 200
-
+```
 ### /signup
-
+```
 def test_signup_page_contains_form():
     response = client.get("/signup")
     assert "form" in response.text
@@ -33,9 +34,9 @@ def test_signup_page_contains_email_input():
 def test_signup_page_contains_login_link():
     response = client.get("/signup")
     assert "/login" in response.text
-
+```
 ### /login
-
+```
 def test_login_page_contains_form():
     response = client.get("/login")
     assert "form" in response.text
@@ -51,9 +52,9 @@ def test_login_page_contains_password_input():
 def test_login_page_contains_signup_link():
     response = client.get("/login")
     assert "/signup" in response.text
-
+```
 ### /signup password checks
-
+```
 def test_signup_password_do_not_match():
     assert check_sign_up_password("notmatching1!", "matching1!") == "Passwords do not match"
 
@@ -71,9 +72,9 @@ def test_signup_password_no_special_characters():
 
 def test_signup_password_valid():
     assert check_sign_up_password("ValidPassword91!", "ValidPassword91!") is None
-
+```
 ### /login passwords checks
-
+```
 def test_login_password_too_short():
     assert check_log_in_password("short1!") == "Password must be at least 8 characters"
 
@@ -88,9 +89,9 @@ def test_login_password_no_special_character():
 
 def test_login_password_valid():
     assert check_log_in_password("ValidPassword91!") == None
-
+```
 ### /signup db checks 
-
+```
 def test_signup_post_redirects_on_success():
     response = client.post("/signup", data={
         "username": "testuser",
@@ -109,3 +110,4 @@ def test_signup_post_fails_with_mismatched_passwords():
     }, follow_redirects=False)
     assert response.status_code == 303
     assert "error" in response.headers["location"]
+```
