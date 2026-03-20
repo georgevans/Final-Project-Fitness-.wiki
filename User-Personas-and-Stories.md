@@ -1,274 +1,205 @@
-# User Personas
+# Personas
+
+## Alice – Casual Fitness User
+**Context & Role**
+- 38-year-old office worker  
+- Exercises occasionally (walking, yoga)  
+- Uses phone for everything  
+- Wants simple, easy-to-use apps  
+
+**Goals**
+- Log workouts quickly (e.g. a 30-minute walk)  
+- View weekly/monthly activity summaries  
+- Maintain consistency with simple goals  
+
+**Pain Points**
+- Apps are too complex and feature-heavy  
+- Hard to see simple progress summaries  
+- Manual logging feels tedious  
+- No clear view of consistency  
+
+**Needs & Constraints**
+- Simple workout logging (type, duration, date)  
+- Weekly/monthly summaries and visual consistency  
+- Optional smartwatch syncing  
+- No interest in social features or advanced metrics  
+- Does not want to share data  
+
+---
+
+## Bob – Competitive Athlete
+**Context & Role**
+- 34-year-old PE teacher  
+- Training for a triathlon (swimming, cycling, running)  
+- Trains 5x per week  
+
+**Goals**
+- Create structured multi-sport training plans  
+- Track and analyse performance across all sports  
+- Monitor progress over time  
+
+**Pain Points**
+- Manual logging (spreadsheets) is time-consuming  
+- Difficult to track all three sports together  
+- Often forgets to log workouts  
+
+**Needs & Constraints**
+- Training schedules across multiple sports  
+- Progress visualisation and performance tracking  
+- Notifications/reminders  
+- Mobile-friendly  
+- No interest in diet tracking  
+
+---
+
+## Jed – Personal Trainer
+**Context & Role**
+- Certified personal trainer managing multiple clients  
+
+**Goals**
+- View historical performance per client/exercise  
+- Adjust target weights based on progression  
+- Manage multiple clients efficiently  
+
+**Pain Points**
+- Manual progression calculations  
+- Switching between client records  
+- Missing/inconsistent data  
+
+**Needs & Constraints**
+- Quick access during sessions  
+- Accurate, data-driven adjustments  
+- Client management system  
+- No need for social or competition features  
+
+---
+
+## Mike – Advanced Lifter
+**Context & Role**
+- 26-year-old finance worker  
+- Optimises training and recovery  
+
+**Goals**
+- Create custom workout programmes  
+- Track strength, sleep, and recovery  
+- Adjust training based on recovery data  
+
+**Pain Points**
+- Data split across multiple apps  
+- Hard to link recovery to performance  
+- Relies on guesswork  
+
+**Needs & Constraints**
+- Clear but informative analytics  
+- Integration of recovery + workout data  
+- Not interested in social or coaching features  
+
+---
+
+## Cody – Beginner Gym User
+**Context & Role**
+- 22-year-old university student  
+- New to gym training  
 
-This page contains information about the 4 user personas for whom we are designing this fitness tracker.
-
-## Alice
-
-### Context and role:
-- 38 year old
-- Office Worker
-- Walks and does yoga for fitness
-- Hasn't got a specific goal
-- Uses her phone for everything
-- Expects apps to be simple
-
-### Pain points
-- No reliable way of knowing whether she's actually been consistent week to week with gym
-- She finds most apps overwhelming, full of features she doesn't need
-- Doesn't want to spend time manually entering lots of data
-
-### Goals and Success
-- She wants a simple view of how active she's been over time and reminders
-- Wants to log workouts like a 30 minute walk
-- Get a clear picture of her week in under a minute
-- Appreciate being able to sync to her smartwatch
-
-### Constraints and non-goals
-- No interest in competitions, leader boards or group training
-- She doesn't want to share her data with anyone
-- Performance metrics beyond basic duration and frequency are not relevant to her
-
-### Stories
-**Story 1**
-
-* As a casual user,
-* I can log a walk by entering type, duration and date
-* So that I have a record of my exercise over time without having to fill in complex details
-
-**Story 2**
-
-* As a casual user,
-* I can view a summary of my activity over the past week or month
-* So that I can quickly see whether I've been consistent
-
-**Story 3**
-
-* As a Casual User,
-* I can connect my smartwatch or fitness tracker to the site and have my activies sync
-* so that I don't have to manually log every walk or workout
-
-**Story 4**
-
-* As a casual User
-* I can view a simple visual summary of how active I've been over the past week
-* So that I can quickly see if i'm maintaining a consistent healthy routine wihtout being overwhelmed with detailed performance data.
-
-**Story 5**
-
-* As a casual user,
-* I can set a basic weekly activity goal such as a target number of active days or minutes of exercise,
-* So that I have a gentle benchmark to work towards without committing to a structured training programme.
-
-
-## Bob
-
-### Context & Role:
-- Bob, age 34, secondary school PE teacher
-- Trains 5x weekly
-- Entered his first triathlon which is 6 months away
-- Balances his job and coaching duties alongside personal training goals
-
-### Pain Points:
-- Manually logging workouts on a spreadsheet is too time-consuming
-- Hard to see progress of all three sports (cycling, swimming, running) at once
-- No notification system in place as often forgets after teaching
-
-### Goals & Success:
-- Complete first triathlon within target time
-- Progress charts showing improvement over course of training with practice test results to use for comparison
-- Training plan covering all three sports which can be seen at the same time
-- Open to competitive leaderboards
-- Would like new route suggestions as he gets bored of old ones
-- Smartwatch capability
-
-### Constraints & Non-Goals:
-- Limited time for training due to job
-- Prefers mobile access
-- Does not want diet plans
-
-### Stories
-
-**Story 1**
-
-* As a competitive athlete
-* I can create a training programme to schedule workouts for swimming, cycling and running across a set time
-* So that I can follow a structured plan towards my triathlon
-
-**Story 2**
-
-* As a competitive athlete
-* I can log details of each completed workout and view a visual summary of my progress over time
-* So that I can see where my strengths/weaknesses lie across all three sports and adjust my training plan accordingly if I am falling behind on a target
-
-## Jed
-
-### Context & Role
-- Certified personal trainer managing multiple clients with varied fitness goals. 
-- Uses the system to monitor performance data and adjust exercise targets based on client progress.
-
-### Goals & Success
-- View historical performance data per client and per exercise
-- Identify trends in strength or endurance over time
-- Update target weights for upcoming sessions
-- Ensure targets are realistic, progressive, and data-driven
-
-### Pain Points
-- Manually calculating progression between sessions
-- Switching between multiple client records
-- Inconsistent or missing historical data
-- At the moment: Relies on spreadsheets or memory to adjust weights
-
-### Constraints & Non-Goals
-- Limited time between client sessions
-- Needs quick access during live training
-- Must avoid incorrect target adjustments
-
-#### Non-Goals
-- Does not need advanced social features
-- Does not require competition tracking tools
-- Not focused on casual fitness summaries
-
-### Stories
-
-**Story 1**
-
-* As a personal trainer,
-* I can view a client’s historical weight performance for a specific exercise,
-* So that I can adjust their next session’s target weight accurately and progressively
-
-**Story 2**
-
-* As a personal trainer,
-* I can update a client’s target weight directly within their exercise plan,
-* So that their session remains aligned with their progress and training goals.
-
-**Story 3**
-
-* As a trainer,
-* I can add a new client to my account,
-* So that I can manage their training.
-
-
-## Mike
-
-### Context & Role
-
-* 26 year old
-* Works in finance
-* Optimizes every aspect of his health in terms of recovery and training
-
-### Goals & Success
-
-* Can make own workout plan
-
-* Track sleep and recovery metrics from wearable devices
-
-* Monitor how recovery affects workout performance
-
-* Adjust training intensity based on recovery levels
-
-* Reduce risk of overtraining or fatigue
-
-### Pain Points
-
-* Sleep data and workout data are stored in separate apps
-
-* Difficult to connect recovery with training performance
-
-* At the moment: Makes training decisions based on guesswork
-
-### Constraints and Non-Goals
-
-* Needs clear yet informative summaries rather than complex statistics
-
-* Not interested in competition tracking
-
-* Does not need advanced coaching features
-
-* Not focused on managing multiple clients
-
-### Stories
-
-**Story 1**
-
-* As an advanced lifter,
-* I can create my own workout programme,
-* So that I can train in a way that matches my goals.
-
-**Story 2**
-
-* As an advanced lifter,*
-* I can add and remove exercises from my programme,
-* So that I can customise each workout.
-
-**Story 3**
-
-* As an advanced lifter,
-* I can log the weight and reps for each set,
-* So that I can track my performance accurately.
-
-**Story 4**
-
-* As an advanced lifter,
-* I can view detailed graphs of my strength progression,
-* So that I can analyse my training over time.
-
-**Story 5**
-
-* As an advanced lifter,
-* I can view recovery data such as sleep,
-* So that I can understand how recovery affects my performance.
-
-**Story 6**
-
-* As an advanced lifter,
-* I can compare recent sessions with older sessions,
-* So that I can identify trends in my lifting progress.
-
-## Cody
-
-### Context and role:
-* 22 year old
-* University student
-* Recently started going to the gym
-* Wants to improve general fitness and strength
-* Has limited experience with weight training
-* Uses fitness apps on their phone while at the gym
-* Expects the app to clearly tell them what exercises to do
-
-### Pain points
-* Doesn't always know what exercises to perform during a workout
-* Unsure what weight they should be lifting for each exercise
-* Often forgets what they lifted in previous sessions
-* Gym programmes online can be confusing or too advanced
-
-### Goals and Success
-* Wants a clear weekly workout programme to follow
-* Wants to see exercises, rep ranges, and target weights for each workout
-* Wants to log the weight and reps completed during each session
-* Wants to see previous workouts so they can try to improve each time
-
-### Constraints and non-goals
-* Not interested in advanced analytics or detailed performance metrics
-* Does not need smartwatch integration or endurance tracking
-* Does not want complex features that make the app harder to use
-
-### Stories
-
-**Story 1**
-
-* As a new lifter,
-* I can receive suggested workout programmes,
-* So that I know what exercises to do.
-
-**Story 2**
-
-* As a new lifter,
-* I can view a simple workout layout with exercises, reps, and target weights,
-* So that I do not feel overwhelmed.
-
-**Story 3**
-
-* As a new lifter,
-* I can log my workout after finishing it,
-* So that I can keep track of my progress.
+**Goals**
+- Follow a clear workout programme  
+- Track weights, reps, and progress  
+- Improve strength and fitness  
+
+**Pain Points**
+- Doesn’t know what exercises to do  
+- Unsure what weights to lift  
+- Forgets previous performance  
+- Programmes can be confusing  
+
+**Needs & Constraints**
+- Simple guided workout plans  
+- Clear exercise instructions (reps, weights)  
+- Easy workout logging  
+- No need for advanced analytics or smartwatch features  
+
+---
+
+# User Stories
+
+## Alice (Casual User)
+1. As a casual user, I can log a workout (type, duration, date) so that I can track exercise over time simply.  
+2. As a casual user, I can view weekly/monthly summaries so that I can see consistency.  
+3. As a casual user, I can sync a smartwatch so that activities are logged automatically.  
+4. As a casual user, I can view a simple visual summary so that I can quickly understand my activity.  
+5. As a casual user, I can set basic activity goals so that I have a benchmark to follow.  
+
+## Bob (Competitive Athlete)
+6. As a competitive athlete, I can create a multi-sport training programme so that I can prepare for events.  
+7. As a competitive athlete, I can log workouts and view progress so that I can analyse strengths and weaknesses.  
+
+## Jed (Personal Trainer)
+8. As a personal trainer, I can view a client’s historical performance so that I can adjust targets accurately.  
+9. As a personal trainer, I can update client target weights so that training aligns with progress.  
+10. As a personal trainer, I can add/manage clients so that I can track multiple users.  
+
+## Mike (Advanced Lifter)
+11. As an advanced lifter, I can create and customise workout programmes so that they match my goals.  
+12. As an advanced lifter, I can log sets (weight/reps) so that I can track performance.  
+13. As an advanced lifter, I can view strength progression graphs so that I can analyse training.  
+14. As an advanced lifter, I can track recovery data (e.g. sleep) so that I can optimise performance.  
+15. As an advanced lifter, I can compare past and recent sessions so that I can identify trends.  
+
+## Cody (Beginner User)
+16. As a beginner user, I can receive suggested workout programmes so that I know what to do.  
+17. As a beginner user, I can view simple workout plans so that I am not overwhelmed.  
+18. As a beginner user, I can log workouts so that I can track progress.  
+
+## General / System
+19. As a user, I can view past workouts so that I can review activity history.  
+20. As a user, I can delete incorrect workouts so that my data remains accurate.  
+
+---
+
+# Sprint Goals
+
+## Sprint Goal 2: Goal Setting & Progress Tracking
+**Covers:** User Stories 3, 5, 8, 9  
+
+**Acceptance Criteria**
+- Users can set goals (activity, weight, time, distance)  
+- Users can view historical performance  
+- Users can set, update, and remove goals  
+
+---
+
+## Sprint Goal 3: Multi-Sport Training
+**Covers:** User Stories 6, 7  
+
+**Acceptance Criteria**
+- Log workouts across multiple sports  
+- Create structured training schedules  
+- Track performance across sessions  
+
+---
+
+## Sprint Goal 4: Workout Logging & Summaries
+**Covers:** User Stories 1, 2, 3  
+
+**Acceptance Criteria**
+- Log workout details (type, duration, etc.)  
+- Save workouts to user account  
+- View weekly/monthly summaries  
+- View visual consistency summaries  
+
+---
+
+## Sprint Goal 5: Training Plan Tracking
+**Covers:** User Stories 6, 7  
+
+**Acceptance Criteria**
+- Show planned vs completed workouts  
+- Display completion percentage  
+- Notify users if they are behind/on track  
+
+---
+
+## Sprint Goal 6: Advanced Features Access
+**Acceptance Criteria**
+- Users complete onboarding survey (experience level)  
+- Advanced users gain access to more complex features (analytics, planning tools)  
