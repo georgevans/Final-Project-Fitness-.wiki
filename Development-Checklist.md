@@ -2,7 +2,7 @@ This is to ensure that we follow a standard when completing work.
 
 There should already be a sprint goal for what you are trying to implement. 
 
-However if not create one!
+However if not create one
 
 Checklist:
 
@@ -10,15 +10,19 @@ Checklist:
 
 2. Create Branch ```git checkout -b feature/your-feature-name```
 
-3. Develop your feature. Make sure you use the coding standards in the wiki.
+3. Create branch on neon (check below section)
 
-4. Write unit tests and use ```pytest tests/``` to run them. If all pass then create a pull request
+4. Create .env file (add it to .gitignore)
 
-3. Get someone else to review your pull request (check tests and code standards) before merging to main
+5. Develop your feature. Make sure you use the coding standards in the wiki.
 
-4. Explain technical decisions on the wiki in the "Technical Decisions" file (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
+6. Write unit tests and use ```pytest tests/``` to run them. If all pass then create a pull request
 
-5. Done!
+7. Get someone else to review your pull request (check tests and code standards) before merging to main
+
+8. Explain technical decisions on the wiki in the "Technical Decisions" file (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
+
+9. Done!
 
 ## Editing Actual Code
 
@@ -29,6 +33,13 @@ ALWAYS BRANCH!
 1. Navigate to sprints and click on one.
 2. Scroll down and on the right side there should be a subheading 'Development'.
 3. Create a branch
+
+### Branching on Neon
+
+1. Navigate to branch option on left panel menu
+2. Click on create branch and then write the branch name you want in the entry
+3. Copy the connection string and put it in your .env file.
+4. Any changes you make to the db will now only apply to your branch
 
 ### Create pull request
 
