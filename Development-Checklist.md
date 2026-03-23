@@ -43,13 +43,15 @@ ALWAYS BRANCH!
 
 ### Create pull request
 
-**In terminal**
+1. Click on pull requests tab on github repo
 
-git checkout main
+2. swap compare branch with your branch
 
-git pull origin main
+3. Click create new pull request
 
-git checkout -b html/signup-survey
+4. Get others to approve it
+
+5. Merge to main
 
 **From source control**
 
