@@ -30,9 +30,9 @@ ALWAYS BRANCH!
 
 ### Branching
 
-1. Navigate to sprints and click on one.
-2. Scroll down and on the right side there should be a subheading 'Development'.
-3. Create a branch
+1. Run the git code ```git checkout -b feature/your-feature-name``` 
+2. You should see in the terminal a orange text with the branch name at the end of the command line
+3. When closing the branch (when the feature is done and tested) make a pull request.
 
 ### Branching on Neon
 
