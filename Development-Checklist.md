@@ -38,7 +38,7 @@ ALWAYS BRANCH!
 
 1. Navigate to branch option on left panel menu
 2. Click on create branch and then write the branch name you want in the entry
-3. Copy the connection string and put it in your .env file.
+3. Copy the connection string and put it in your .env file.(replace current conn string)
 4. Any changes you make to the db will now only apply to your branch
 
 ### Create pull request
