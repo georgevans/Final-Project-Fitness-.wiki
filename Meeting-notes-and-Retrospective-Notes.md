@@ -59,25 +59,25 @@ Meeting Purpose: In this meeting, we discussed frameworks and caught up on the w
 Attendance: 3/4 team members 
 
 Issues Covered:
-* Discussed different frameworks and decided on react, however after the meeting we realised react would not be the best 
+* Discussed different frameworks and decided on react, however after the meeting we realised react may not be the best choose as it meant re-doing a lot of back end work that had already been completed. This was decided as a team to be the best decision gong forward. 
+* Focussed on doing more sprint goals covering all the features we wanted for our website. This meant adding more user stories and goals as the project progressed. 
 
 
-* Divided project brief into sub-tasks based on pages from UI framework
-* Choose to start with sprint goal #1 which is allowing a user to login/signup. This is because it seemed like a good place to begin with, as it's the first encounter for a user on the website.
-* Decided to have a short survey after the sign up page which will ask a user about what activity they are interested in and physical fitness level in order to tailor the website towards their interest/level. 
-* Planned to use Kanban board to keep track of which tasks need doing, which tasks are in the process of being done and which tasks are done. This way all team members can actively see what is being done to avoid any confusion and improve tea effectiveness 
-* We will use comments/edits on each task on board to summarise what we have done to improve documentation and clarification to team 
+## Team Meeting 4
+Date: 23/03/26
+
+Location: Bragg 2.07
+
+Meeting Purpose: In this meeting, we got up to date on previous tasks and each member assigned a task for themselves to work on as we are approaching end of semester 2. 
+
+Attendance: 4/4 team members 
+
+Issues Covered:
+* Each member assigned themselves a sprint goal to work with. The idea is to use that sprint goal and develop it into a working function on our website, for example if a sprint goal is a user is successfully able to login/signup, then the team member will work on a login or home page for the website. 
+* Neon Console? .......
 
 
 
-
-
-# Retrospective Notes
-
-After every sprint discuss how we could change work practices to improve our efficieny as a team. Try to relate to past retrospectives aswell.
-what went well/didnt:
-things to continue/stop doing:
-improvements:
 
 
 
