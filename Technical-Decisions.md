@@ -48,3 +48,26 @@ async def root():
 ```
 
 This allows us to later add in checks that could see if a user has an account then check if they are logged in, if they are then the site could load /home instead of /signup.
+
+## Sprint 5 
+
+"Competitive athletes can plan and track a structured multi-sport training programme"
+
+### Decision - Dropping the 'Weights' table
+
+#### What changed
+- Weights table removed
+- Difficulty moved to Exercise table
+- ExerciseSet now references Exercise using ExerciseID
+- Unit column removed from ExerciseSet 
+
+#### Why changes were made
+- Weights table didn't really do anything, it just stored the Difficulty attribute which is closer linked to a set than an entire weight based workout making the table useless
+- Moving Difficulty means all exercise level data lives in one place which makes queries simple and makes the SQL a bit more readable (as what previously required two statements now only requires one, this also reduces server side load)
+
+#### How this links to user stories
+- **Mike (Advanced Lifter)** — "I can log sets (weight/reps) so that I can track performance"
+- **Mike (Advanced Lifter)** — "I can view strength progression graphs so that I can analyse training"
+- **Bob (Competitive Athlete)** — "I can log workouts and view progress so that I can analyse strengths and weaknesses"
+- **Jed (Personal Trainer)** — "I can view a client's historical weight performance for a specific exercise"
+
