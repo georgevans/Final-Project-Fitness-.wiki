@@ -72,6 +72,9 @@ This allows us to later add in checks that could see if a user has an account th
 - **Jed (Personal Trainer)** — "I can view a client's historical weight performance for a specific exercise"
 
 ## Sprint 3
+
+"Competitive athletes can plan and track a structured multi-sport training programme"
+
 ### Decision 
 **Hardcoding default workout programmes into site**:
 ```code
