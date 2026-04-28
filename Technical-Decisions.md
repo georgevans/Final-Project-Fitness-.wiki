@@ -149,7 +149,7 @@ DEFAULT_PROGRAMMES = {
 - Ensures consistent data structure regardless of how programme is created
 
 #### How this links to user stories
-- Cody (Beginner Gym User) — "I can follow a clear workout programme so that I know what exercises to do"
-- Alice (Casual Fitness User) — "I can quickly start using the app without complex setup"
-- Bob (Competitive Athlete) — "I can create structured multi-sport training plans so that I can train effectively"
-- Mike (Advanced Lifter) — "I can create custom workout programmes so that I can optimise my training"
+- **Cody (Beginner Gym User)** — "I can follow a clear workout programme so that I know what exercises to do"
+- **Alice (Casual Fitness User)** — "I can quickly start using the app without complex setup"
+- **Bob (Competitive Athlete)** — "I can create structured multi-sport training plans so that I can train effectively"
+- **Mike (Advanced Lifter)** — "I can create custom workout programmes so that I can optimise my training"
