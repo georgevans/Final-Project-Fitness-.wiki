@@ -15,6 +15,7 @@ A story is considered DONE only when ALL the following are true:
 ### Pull Request & Integration
 * Opened as a PR (not pushed directly to main).
 * At least one teammate reviewed it.
+* Automatic CI tests must pass
 * Reviewer confirmed:
 * Code is understandable.
 * It meets the DoD.
