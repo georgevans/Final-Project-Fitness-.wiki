@@ -118,18 +118,38 @@ DEFAULT_PROGRAMMES = {
 }
 ```
 
-### What changed
+#### What changed
 - Default workout programmes defined as static array within code
 - Programmes are loaded directly from app rather than database
 - No database tables required
 
-### Why changes were made
+#### Why changes were made
 - Removes dependency on database
 - Reduces the system complexity during development
 - Improves performance by avoiding unnecessary queries
 - Allows faster iteration during early deployment 
 
-### How this links to user stories
-- **Cody** - "I can follow a clear workout programme so that I know what exercises to do"
-- **Alice** - "I can quickly start logging workouts without complex setup"
-- **Bob** - "I can follow a structured training plan so that I can train consistently across multiple sports"
+#### How this links to user stories
+- **Cody (Beginner gym user)** - "I can follow a clear workout programme so that I know what exercises to do"
+- **Alice (Casual fitness user)** - "I can quickly start logging workouts without complex setup"
+- **Bob (Competitive athlete)** - "I can follow a structured training plan so that I can train consistently across multiple sports"
+
+### Decision 
+**Supporting Both Default and Custom Programme Creation**:
+
+#### What changed
+- Added support for two programme creation paths
+- Users can select a predefined plan or create their own weekly schedule
+- Backend handles both flows using a single endpoint with conditional logic
+
+#### Why changes were made
+- Provides flexibility 
+- Reduces friction for new users by allowing use of structured plans
+- Supports more advanced users who require control over their training schedule
+- Ensures consistent data structure regardless of how programme is created
+
+#### How this links to user stories
+- Cody (Beginner Gym User) — "I can follow a clear workout programme so that I know what exercises to do"
+- Alice (Casual Fitness User) — "I can quickly start using the app without complex setup"
+- Bob (Competitive Athlete) — "I can create structured multi-sport training plans so that I can train effectively"
+- Mike (Advanced Lifter) — "I can create custom workout programmes so that I can optimise my training"
