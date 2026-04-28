@@ -71,3 +71,62 @@ This allows us to later add in checks that could see if a user has an account th
 - **Bob (Competitive Athlete)** — "I can log workouts and view progress so that I can analyse strengths and weaknesses"
 - **Jed (Personal Trainer)** — "I can view a client's historical weight performance for a specific exercise"
 
+## Sprint 3
+### Decision 
+**Hardcoding default workout programmes into site**:
+```code
+DEFAULT_PROGRAMMES = {
+    "Triathlon Training Plan": [
+        {"day": "Monday", "activity": "Rest", "type": "rest"},
+        {"day": "Tuesday", "activity": "Open Water Swim", "type": "cardio"},
+        {"day": "Wednesday", "activity": "Cycle", "type": "cardio"},
+        {"day": "Thursday", "activity": "Run", "type": "cardio"},
+        {"day": "Friday", "activity": "Rest", "type": "rest"},
+        {"day": "Saturday", "activity": "Long Cycle", "type": "cardio"},
+        {"day": "Sunday", "activity": "Long Run", "type": "cardio"},
+    ],
+    "5K Running Plan": [
+        {"day": "Monday", "activity": "Rest", "type": "rest"},
+        {"day": "Tuesday", "activity": "Easy Run", "type": "cardio"},
+        {"day": "Wednesday", "activity": "Cross Train", "type": "cardio"},
+        {"day": "Thursday", "activity": "Tempo Run", "type": "cardio"},
+        {"day": "Friday", "activity": "Rest", "type": "rest"},
+        {"day": "Saturday", "activity": "Long Run", "type": "cardio"},
+        {"day": "Sunday", "activity": "Recovery Run", "type": "cardio"},
+    ],
+    "General Fitness Plan": [
+        {"day": "Monday", "activity": "Strength Training", "type": "weights"},
+        {"day": "Tuesday", "activity": "Cardio", "type": "cardio"},
+        {"day": "Wednesday", "activity": "Rest", "type": "rest"},
+        {"day": "Thursday", "activity": "Strength Training", "type": "weights"},
+        {"day": "Friday", "activity": "Cardio", "type": "cardio"},
+        {"day": "Saturday", "activity": "Active Recovery", "type": "cardio"},
+        {"day": "Sunday", "activity": "Rest", "type": "rest"},
+    ],
+    "Strength Training Plan": [
+        {"day": "Monday", "activity": "Upper Body", "type": "weights"},
+        {"day": "Tuesday", "activity": "Lower Body", "type": "weights"},
+        {"day": "Wednesday", "activity": "Rest", "type": "rest"},
+        {"day": "Thursday", "activity": "Upper Body", "type": "weights"},
+        {"day": "Friday", "activity": "Lower Body", "type": "weights"},
+        {"day": "Saturday", "activity": "Full Body", "type": "weights"},
+        {"day": "Sunday", "activity": "Rest", "type": "rest"},
+    ]
+}
+```
+
+### What changed
+- Default workout programmes defined as static array within code
+- Programmes are loaded directly from app rather than database
+- No database tables required
+
+### Why changes were made
+- Removes dependency on database
+- Reduces the system complexity during development
+- Improves performance by avoiding unnecessary queries
+- Allows faster iteration during early deployment 
+
+### How this links to user stories
+- **Cody** - "I can follow a clear workout programme so that I know what exercises to do"
+- **Alice** - "I can quickly start logging workouts without complex setup"
+- **Bob** - "I can follow a structured training plan so that I can train consistently across multiple sports"
