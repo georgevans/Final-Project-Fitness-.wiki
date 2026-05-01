@@ -72,6 +72,52 @@ The goal of the UI was clarity, speed of access and low cognitive load, ensuring
 
 ## Consistent Global Navigation
 
+A fixed nav bar is used on all pages to provide direct access to the system core features:
+- Home
+- Add workout
+- Programmes
+- Competitions
+- Progress 
+- Guides
+- Settings
+- Logout
+
+This design was chosen so that users don't need to learn different navigation structures.
+
+## Rationale behind navigation simplicity
+
+We chose a single navbar over a complex routing structure as it better suites non-technical and beginner users:
+- **Alice (casual user)** - benefits from immediate access to logging 
+- **Cody (Beginner user)** - avoids confusion caused by multi-layered navigation structures
+- **Bob (Competitive athlete)** - needs fast switching between training, progress, and programme views
+
+## Home page as central dashboard
+The home page was designed to be more of a hub than a static landing page. It shows a current training programme overview, list of logged workouts, search and filter functions for past workouts.
+
+This supports users who need a quick snapshot of their training status.
+- **Bob** benefits from quickly reviewing programme progress
+- **Mike** can monitor training consistency 
+- **Alice** can immediately see a overview of activity 
+
+## Workflow-based navigation
+
+Instead of organising navigation purely around features, it was designed around workflows.
+- Logging a workout -> add workout page
+- Reviewing progress -> progress page
+- Following training plans -> programmes page
+- Checking overall activity -> Home page
+
+## Trade-offs and design limitations
+
+Simplified navigation improves the usability, it introduces several trade-offs:
+- All features are presented on the navbar which may become slightly crowded as the system scales
+- Advanced grouping 
+- Users must rely on page familiarity rather than structured menus for discovery 
+
+## Summary
+
+This approach ensures that users with very different needs, from casual tracking to structured athletic training, can access all key features easily.
+
 # Layout and component design
 
 # Workout logging interface
