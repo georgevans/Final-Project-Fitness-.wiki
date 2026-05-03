@@ -120,6 +120,8 @@ This approach ensures that users with very different needs, from casual tracking
 
 # Layout and component design
 
+The interface users a card-based layout to organise content into clear, visually seperated sections
+
 # Workout logging interface
 
 # Programme system UI
