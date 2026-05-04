@@ -59,3 +59,41 @@ These two tables are the entire data foundation for that goal:
 
 #### Future
 This new schema also allows us to develop programme sharing, where a user can share their programme to others. This could feature things like favouriting programmes and maybe even social features such as liking others programmes and maybe even comments.
+
+## Fourth Iteration
+
+### Description
+
+**New table: Settings**
+
+This table introduces user-level configuration that control how data is displayed across the application
+
+It stores:
+- Prefered measurement units for weight and distance
+- Timestamps for creation and last update
+- A direct relationship to the user via userId
+
+Each user has one settings record each, allowing personalisation of workout data without altering stored workout history
+
+This table includes:
+- Foreign key relationship to users
+- Cascading delete so settings are removed automatically if user account is deleted
+
+### Why changes were made
+
+Before this, all users used fixed units, regardless of preference or background.
+
+This created issues:
+- Competitive athletes needing consistent performance metrics across sports may face confusion
+- Casual users wanting familiar units
+- Advanced users requiring consistency for analysis across datasets
+- No flexibility for future expansion 
+
+The settings table resolves this by separating user preference data from core workout data, this allows the system to remain consistent while still being personalised.
+
+### How this fits goals
+- **Alice** - Improves usability by allowing simple, readable workout summaries without technical measurement friction
+- **Bob** - Supports multi-sport clarity by allowing appropriate unit representation across different training types
+- **Mike** - Enables more accurate analysis and consistency in strength tracking and progression modelling
+- **Cody** - Reduces complexity during onboarding by allowing simplified or default unit settings
+- **Jed** - Ensures client data is displayed consistently during sessions, improving communication and adjustments
