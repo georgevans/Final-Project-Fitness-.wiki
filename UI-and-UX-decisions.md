@@ -120,20 +120,116 @@ This approach ensures that users with very different needs, from casual tracking
 
 # Layout and component design
 
-The interface users a card-based layout to organise content into clear, visually seperated sections
+The interface users a card-based layout to organise content into clear, separated sections. This allowed for easy addition of new components and features as well as allowing users to quickly identify relevant information without having to read a large quantity of text.
+
+Some choices we made:
+- Section for workouts with clear card for each workout instance
+- Consistent spacing and alignment 
+- Grouped form inputs to reduce chance of user error
+
+### Users benefitted:
+- **Alice and Cody** by making the UI easy to understand fast
+- **Bob and Mike** by allowing quick navigation through data
 
 # Workout logging interface
 
+The workout logging interface is critical to this project and was therefore a key focus in the design of the UI. The goal was to minimise friction while supporting both simple and more complex data entry.
+
+Key features:
+- Separate flows for different workout types (cardio vs weight)
+- Input fields for sets, reps and weights
+- Step-by-step form layout
+
+This reduces the cognitive load for beginners.
+
+### Users benefitted:
+- **Cody** benefits from clear guidance and reduced confusion
+- **Alice** can log simple workouts quickly
+- **Mike and Bob** can input structured performance data
+
 # Programme system UI
+
+The programme system UI is another critical component of this project. It needed to provide both guided and custom training options to support users of varying experience levels.
+
+Key features:
+- Predefined programmes for beginners
+- Clear week based structure for workouts
+- Card-based display of programmes for easy selection, editing and removal
+
+### Users benefitted:
+- **Cody** can follow structured plans without knowledge
+- **Bob and Mike** can manage and follow structured training schedules
 
 # Visual design choices
 
+The system uses a dark theme by default with clear contrast and minimal colour usage to improve both the readability and focus of the site.
+
+Decisions:
+- Dark background to reduce eye strain
+- Accent colours to highlight key actions
+- Clean typography for readability and hierarchy
+- Consistent use of colours reinforced by a default colour list in the main.css file:
+```css
+:root {
+    --toasted-almond: #EA8C55;
+    --rosy-copper: #C75146;
+    --brick-red: #AD2E24;
+    --dark-wine: #81171B;
+    --black-cherry: #540804;
+    --charcoal: #3B3738;
+
+    --bg: #1a1517;
+    --surface: #2a2224;
+    --surface-raised: #332729;
+    --text-primary: #f0e8e0;
+    --text-secondary: #a89890;
+    --border: rgba(234, 140, 85, 0.15);
+}
+```
+
+These decisions were made as they benefit users like **Mike and Jed** who are likely to be using the site for extended periods (checking data and progress). The consistent colours and theme also benefit users like **Alice and Cody** who can better understand the function of buttons due to clear colouring (like delete buttons being red, accept being green etc)
+
 # Usability decisions
+
+Usability was a massive priority for this system. Part of this was reduction in unnecessary interactions
+
+Key decisions:
+- Minimal steps required to complete core tasks
+- Clear input fields and structured forms
+- Consistent navigation across pages
+
+### Users benefitted:
+- Fast interaction for **Alice**
+- Reduced errors for **Cody**
+- Efficient workflows for **Jed**
 
 # Trade-offs and limitations
 
+To keep the system as simple as possible some design trade-offs were made:
+- Reduced feature visibility to avoid overwhelming users
+- Limited advanced configuration in favour of usability
+- Flat navigation structure rather than hierarchical menus
+
+While this improves beginner accessibility, it may limit flexibility for advanced users like **Mike**
+
 # Evaluation of design against user needs
 
-# Future improvements
+The system successfully addresses the needs of different personas:
+- **Alice** can log workouts quickly and view simple summaries
+- **Cody** benefits from guided programmes and clear structure
+- **Bob** can follow structured training and track progress
+- **Jed** can access performance data efficiently
+- **Mike** can log detailed workouts and monitor progression
 
-Adding a hamburger menu (for mobile users)
+Overall, the design balanced simplicity and functionality well and was usable across a wide range of experience levels
+
+# Future improvements
+- Adding a hamburger menu (for mobile users)
+- Introducing a light mode
+- More advanced analytics and visualisations
+- Improved mobile responsiveness
+- Drag-and-drop programme builder for easier customisation
+- Integration of recovery data 
+- Enhanced exercise guidance
+
+These changes would improve support for both user types (advanced and beginner).
