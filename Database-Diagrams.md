@@ -66,6 +66,11 @@ This new schema also allows us to develop programme sharing, where a user can sh
 
 **New table: Settings**
 
+Sql:
+```sql
+CREATE TABLE "Settings" ( SettingsID SERIAL PRIMARY KEY, "UserID" INT NOT NULL, WeightUnit VARCHAR(5) NOT NULL DEFAULT 'kg', TimeUnit VARCHAR(5) NOT NULL DEFAULT 's', DistanceUnit VARCHAR(5) NOT NULL DEFAULT 'km', CreatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP, UpdatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP, CONSTRAINT fk_settings_user FOREIGN KEY ("UserID") REFERENCES "Users"("UserID") ON DELETE CASCADE );
+```
+
 This table introduces user-level configuration that control how data is displayed across the application
 
 It stores:
