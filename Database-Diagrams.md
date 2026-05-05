@@ -113,3 +113,5 @@ The settings table resolves this by separating user preference data from core wo
 - **Mike** - Enables more accurate analysis and consistency in strength tracking and progression modelling
 - **Cody** - Reduces complexity during onboarding by allowing simplified or default unit settings
 - **Jed** - Ensures client data is displayed consistently during sessions, improving communication and adjustments
+
+One other change that was made during the implementation of the settings page was the addition of the WeightUnit and DistanceUnit columns in the ExerciseSet and Cardio tables. This was required so that users like **Alice** (casual users) dont have to convert the weights from pounds to kilograms or distances from miles to kilometre, thus making the system better suited to those users by removing the cognitive load associated with calculating unit conversions.
