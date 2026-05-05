@@ -9,6 +9,11 @@ Meeting Purpose:
 * In this first meeting we discussed expectations of the project with our product owner.
 
 Attendance: 4/4 team members 
+* George Evans
+* Matthew Ebanks
+* Sarah Rehman
+* Haoyang Yuan
+
 
 Issues Covered:
 - The database schema we initially designed. We will use the feedback to inform our decisions relating to the database schema. 
