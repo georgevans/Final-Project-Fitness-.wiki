@@ -40,6 +40,9 @@ Meeting Purpose:
 * We also began dividing the project into sub tasks.
 
 Attendance: 3/4 team members 
+* George Evans
+* Matthew Ebanks
+* Sarah Rehman
 
 Issues Covered:
 * Decided on using python as this was the language everyone was most confident in 
@@ -61,6 +64,9 @@ Meeting Purpose:
 * Caught up on the work we had done the previous week.
 
 Attendance: 3/4 team members 
+* George Evans
+* Matthew Ebanks
+* Sarah Rehman
 
 Issues Covered:
 * Discussed different frameworks and decided on react, however after the meeting we realised react may not be the best choose as it meant re-doing a lot of back end work that had already been completed. This was decided as a team to be the best decision gong forward. 
@@ -78,6 +84,11 @@ Meeting Purpose:
 * Each member also assigned a task for themselves to work on as we are approaching end of semester 2. 
 
 Attendance: 4/4 team members 
+* George Evans
+* Matthew Ebanks
+* Sarah Rehman
+* Haoyang Yuan
+
 
 Issues Covered:
 * Each member assigned themselves a sprint goal to work with. The idea is to use that sprint goal and develop it into a working function on our website, for example if a sprint goal is a user is successfully able to login/signup, then the team member will work on a login or home page for the website. 
@@ -94,6 +105,8 @@ Meeting Purpose:
 * This was a relatively short meeting since it was during Easter break, main purpose was fixing minor errors and getting a second opinion/review. 
 
 Attendance: 2/4 
+* Matthew Ebanks
+* Sarah Rehman
 
 Issues Covered:
 * Main issue was changes for a specific branch were getting overwritten 
@@ -113,6 +126,9 @@ Meeting Purpose:
 * Talked about adding a few more pages to website to relate further with user stories
 
 Attendance: 3/4
+* George Evans
+* Matthew Ebanks
+* Sarah Rehman
 
 Issues Covered: 
 * Updated teammates on progress and pulled changes from main to see an overview of the work we currently have
