@@ -82,6 +82,8 @@ A fixed nav bar is used on all pages to provide direct access to the system core
 - Settings
 - Logout
 
+<img width="1847" height="57" alt="image" src="https://github.com/user-attachments/assets/77803f37-f651-43e1-bd52-c98bcc66f0a9" />
+
 This design was chosen so that users don't need to learn different navigation structures.
 
 ## Rationale behind navigation simplicity
@@ -106,13 +108,6 @@ Instead of organising navigation purely around features, it was designed around 
 - Reviewing progress -> progress page
 - Following training plans -> programmes page
 - Checking overall activity -> Home page
-
-## Trade-offs and design limitations
-
-Simplified navigation improves the usability, it introduces several trade-offs:
-- All features are presented on the navbar which may become slightly crowded as the system scales
-- Advanced grouping 
-- Users must rely on page familiarity rather than structured menus for discovery 
 
 ## Summary
 
@@ -221,7 +216,83 @@ The system successfully addresses the needs of different personas:
 - **Jed** can access performance data efficiently
 - **Mike** can log detailed workouts and monitor progression
 
-Overall, the design balanced simplicity and functionality well and was usable across a wide range of experience levels
+## Specific changes
+
+### Enhanced "Add workout" button visual design
+
+We found when testing with new users (those who had never seen the site before) that they struggled to figure out how to log a workout. It took close to a minute for some testers to even find the button. For that reason we decided to create a button that would be more eye catching whilst still fitting in with the style of the site.
+
+The low visibility was primarily due to two things:
+- The transparent background
+- The location of the button
+
+We decided to make two changes that would make the button easier to find. The button was redesigned to be green to make it more visually prominent as well as including another version of the add workout button to the home page when a new user first logs in.
+
+**Design rationale:**
+- Visual Hierarchy: The green colour immediately draws the user's eye to the primary action of the page, this cognitive load for users who are trying to quickly log a workout (Users like **Alice** and **Cody**)
+- Position: For new users who simply wish to use the site to log basic training (**Alice**, **Cody** and **Bob**) the original location of the button (the navbar) may be difficult to find. Usually the home page displays the workouts logged, but in the case of a new user we want the logging of the first workout to be as seamless as possible so the add workout button is temporarily displayed in the middle of the page until the first workout is logged.
+<img width="1416" height="287" alt="image" src="https://github.com/user-attachments/assets/87a10276-399a-4115-96d0-4cbe28638e59" />
+
+**User alignment:**
+- **Alice** benefits from the high contrast, easily identifiable button that speeds up her workflow
+- **Cody** gains confidence from clear visual signposting
+- **Bob** can quickly navigate to logging without searching for the button during time sensitive sessions
+
+This change massively reduced the time for new users to log a workout and also helped with returning users in finding the button faster (as it was now accented)
+
+### Programme to workout context preservation
+
+When a user completes training programme day they are given the two choices:
+- Quick complete a programme day - In this case the programme table is updated and ticked off their programme schedule
+- Complete and log a day - The user can complete the full add workout form and their workout will become part of the home page, progress page and be linked to that programme.
+In this case the the programme name is passed to the add workout form.
+
+**UX rationale:**
+- Reduce friction as users don't need to manually type or remember which programme they were following
+- Context preservation maintains the mental model that the workout being logged is part of the programme day the user is completing
+- Workflow efficiency improves. This particularly benefits users like **Bob** and **Mike** who follow structured plans and need to log workouts quickly without losing context
+
+**Users benefitting:**
+- **Cody** benefits from clear guidance to reduce confusion
+- **Alice** can log simple workouts quickly
+- **Mike** and **Bob** can input structured performance data
+
+### Light mode
+The default colour scheme of the site is predominantly blacks and greys. We realised that this could be an issue for visibility on old screens and dimly lit devices.
+
+**UX rationale:**
+- Improving visibility on dimly lit screens. Some users who visit the site may have issues with seeing the content due to their screens being outdated or broken. The light mode helps to mitigate these effects.
+- By giving the user a choice we also introduce a level of customizability to the system
+which more advanced users like **Mike** may benefit from
+
+### Colour coded calendar
+The calendar feature displays upcoming competitions, training programme days and past logged workouts using colours to differentiate between them. This improves readability when reviewing training schedules
+
+**UX rationale:**
+- Visual distinction means users can easily differentiate between the different item types which significantly speeds up information retrieval
+- Pattern recognition due to the colour system allows users to identify training density as well as how far away they are from a competition
+- Accessibility. The colours chosen with sufficient contrast to ensure users with visibility issues could still see the calendar.
+
+**Persona alignment:**
+- **Bob** benefits from immediately seeing competition dates relative to training plans, this makes preparation easier
+- **Mike** can quickly assess training volume and consistency over time through visual pattern recognition
+- **Alice** can see her workout streak or identify gaps without needing detailed analysis
+
+# Evaluation of design against user needs
+- **Alice** can log workouts quickly and view simple summaries
+- **Cody** benefits from guided programmes and clear structure
+- **Bob** can follow structured training and track progress
+- **Jed** can access performance data efficiently 
+- **Mike** can log detailed workouts and monitor progression
+
+# Trade-offs and design limitations
+
+To keep the system simple we had to make some design related trade offs:
+- Reduced feature visibility to avoid overwhelming users
+- Limited advanced configuration in favour of usability
+- Flat navigation structure rather than hierarchical menus
+
+While this improves beginner accessibility, it may limit flexibility for advanced users like Mike.
 
 # Future improvements
 - Adding a hamburger menu (for mobile users)
