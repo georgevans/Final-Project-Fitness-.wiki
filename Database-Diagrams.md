@@ -115,3 +115,6 @@ The settings table resolves this by separating user preference data from core wo
 - **Jed** - Ensures client data is displayed consistently during sessions, improving communication and adjustments
 
 One other change that was made during the implementation of the settings page was the addition of the WeightUnit and DistanceUnit columns in the ExerciseSet and Cardio tables. This was required so that users like **Alice** (casual users) dont have to convert the weights from pounds to kilograms or distances from miles to kilometre, thus making the system better suited to those users by removing the cognitive load associated with calculating unit conversions.
+
+# To add
+- ProgrammeDay table change (adding column for WorkoutID so that advanced users can log details for programme day entries)
