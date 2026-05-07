@@ -198,25 +198,7 @@ Key decisions:
 - Reduced errors for **Cody**
 - Efficient workflows for **Jed**
 
-# Trade-offs and limitations
-
-To keep the system as simple as possible some design trade-offs were made:
-- Reduced feature visibility to avoid overwhelming users
-- Limited advanced configuration in favour of usability
-- Flat navigation structure rather than hierarchical menus
-
-While this improves beginner accessibility, it may limit flexibility for advanced users like **Mike**
-
-# Evaluation of design against user needs
-
-The system successfully addresses the needs of different personas:
-- **Alice** can log workouts quickly and view simple summaries
-- **Cody** benefits from guided programmes and clear structure
-- **Bob** can follow structured training and track progress
-- **Jed** can access performance data efficiently
-- **Mike** can log detailed workouts and monitor progression
-
-## Specific changes
+# Specific changes made during development and why they were made (both UI and UX)
 
 ### Enhanced "Add workout" button visual design
 
@@ -279,10 +261,12 @@ The calendar feature displays upcoming competitions, training programme days and
 - **Alice** can see her workout streak or identify gaps without needing detailed analysis
 
 # Evaluation of design against user needs
+
+The system successfully addresses the needs of different personas:
 - **Alice** can log workouts quickly and view simple summaries
 - **Cody** benefits from guided programmes and clear structure
 - **Bob** can follow structured training and track progress
-- **Jed** can access performance data efficiently 
+- **Jed** can access performance data efficiently
 - **Mike** can log detailed workouts and monitor progression
 
 # Trade-offs and design limitations
