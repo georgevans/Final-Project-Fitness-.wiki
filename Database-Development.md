@@ -116,5 +116,36 @@ The settings table resolves this by separating user preference data from core wo
 
 One other change that was made during the implementation of the settings page was the addition of the WeightUnit and DistanceUnit columns in the ExerciseSet and Cardio tables. This was required so that users like **Alice** (casual users) dont have to convert the weights from pounds to kilograms or distances from miles to kilometre, thus making the system better suited to those users by removing the cognitive load associated with calculating unit conversions.
 
+## Fifth iteration
+
+### Description (What change was made)
+
+In this iteration we added two new tables "Programme" and "ProgrammeDay". Programme stores any training programmes a user has created or subscribed to. It includes a name, start and end date, and an optional target event. The ProgrammeDay table stores the logged activity for any given day on a training programme, whether the user completed it and any optional notes.  ProgrammeDay is linked to the Programme table via ProgrammeID as a foreign key, and ProgrammeDay is linked to Workout using WorkoutID.
+
+### Why this change was made
+- The current schema only supported adding workouts when needed with no planned schedule. This does not meet the needs of users like **Bob** and **Mike**.
+- Without these tables there was no way of letting users know what they should be doing on a given day. It also meant they could not log the completion of a day which undermined the purpose of the Programmes feature.
+- The completed field and ProgrammeDay table allow both simple logging as just "completed" or (by linking a ProgrammeDay entry to the workout table) we can log workout details for completing a programme day which massively improved the UX of the site as it is now much easier to see how workouts link to programmes.
+
+### How this fit user stories
+- **Bob** - "As a competitive athlete, I can create a multi-sport training programme so that I can prepare for events". This table is necessary for this user story to be met. It allows Bob to plan swimming, cycling and running sessions across a structured weekly schedule as well as logging his target event (Triathlon)
+- **Mike** - "As an advanced lifter, I can create and customise workout programmes so that they can match my goals". Mike can create a custom programme using his own knowledge with a weights focus is desired.
+- **Cody** - "As a beginner user I can view simple workout plans so that I am now overwhelmed". The default programme options provided give cody a ready made schedule without needing any knowledge.
+
+## Sixth Iteration
+
+### Description (What changed)
+
+Added a "Competitions" table which stores details of races and events a user has entered or completed. Each record includes a CompetitionID, UserID, Race (name of event), Description (optional), Completed (boolean), ResultTime, CompetitionType (run, cycle etc) and Distance.
+
+### Why this change was made
+- Currently there is no existing way for users to record upcoming races or log their results after completing them
+- The completed and result time fields allow the tracking of both planned and finished events in one place
+- CompetitionType and Distance allow the table to support many different event types without needing separate tables per sport
+
+### How this fits user stories and personas
+- **Bob** - "As a competitive athlete, I can log workouts and view progress so that I can analyse strengths and weaknesses". This gives Bob the ability to record his upcoming triathlon, then log his results time once completed to track and improve
+- **Mike** - "As an advanced lifter, I can compare past and recent sessions so that I can identify trends". Mike can use competition results to benchmark his performance over time.
+
 # To add
 - ProgrammeDay table change (adding column for WorkoutID so that advanced users can log details for programme day entries)
