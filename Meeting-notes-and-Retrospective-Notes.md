@@ -16,8 +16,8 @@ Attendance: 4/4 team members
 
 
 Issues Covered:
-- The database schema we initially designed. We will use the feedback to inform our decisions relating to the database schema. 
-- Expectations of the UI. We are at the stage where we need to look at creating some UI wireframes for our first few sprint goals so we made sure to get information on expectations of the UI which will help in informing our design decisions later.
+* The database schema we initially designed. We will use the feedback to inform our decisions relating to the database schema. 
+* Expectations of the UI. We are at the stage where we need to look at creating some UI wireframes for our first few sprint goals so we made sure to get information on expectations of the UI which will help in informing our design decisions later.
 
 
 ## Team Meeting 2
@@ -156,9 +156,9 @@ Issues Covered:
 ## Retrospective Notes 
 
 **Sprint 1 Retrospective**
-Date: Week 4-5 (March 2026)
-Facilitator: Rotating team member
-Format: Start/Stop/Continue
+* Date: Week 4-5 (March 2026)
+* Facilitator: Rotating team member
+* Format: Start/Stop/Continue
 
 What went well:
 * Core features were built and working including signup, add workout and some of the home page
@@ -191,9 +191,9 @@ Actions:
 
 
 **Sprint 2 Retrospective**
-Date: Week 6-8 (April-May 2026)
-Facilitator: Rotating team member
-Format: Start/Stop/Continue
+* Date: Week 6-8 (April-May 2026)
+* Facilitator: Rotating team member
+* Format: Start/Stop/Continue
 
 What went well:
 * Branching strategy improved significantly as all team members were consistently using feature branches
