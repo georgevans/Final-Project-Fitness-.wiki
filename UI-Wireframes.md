@@ -96,15 +96,10 @@ If the user clicks the add exercise button they are taken to this page that allo
 #### Trainers
 
 * Trainers can add new clients
-* Trainers can see different clients and edit their workout plan
+* Trainers can see different clients and edit their workout 
 
-#### 
-
-
-
-
-
-
+# Conclusion
+These wireframes informed the design decisions documented in the UX and UI design page.
 
 
 
