@@ -1,4 +1,4 @@
-# Welcome to the Final-Project-Fitness Wiki
+# Welcome to the FiTrackr Wiki
 
 ## Project Documentation
 
@@ -9,8 +9,22 @@
 - [Database diagrams](database-diagrams)
 - [Class diagrams](class-diagrams)
 
-## Needed
-- Clear role breakdown (per person)
-- An overall development timeline (How the project evolved over time/after meetings)
-- Justifications for UI and UX decisions
-- Testing justifications for each test (the test in question followed by a small justification that links it to a user)
+## Future Improvements
+
+### Features
+- Hamburger menu for mobile navigation  
+- Strength and cardio progress charts  
+- Fitbit/Garmin workout import  
+- Drag-and-drop programme builder  
+- Sleep and recovery tracking from wearables  
+- Route tracking on maps for runs/cycles  
+- Group training and shared goals  
+- Trainer tools for managing clients  
+- Smart suggestions for reps and weights  
+
+### Technical
+- GitHub Actions CI/CD for automated testing  
+- Improved mobile responsiveness  
+- API rate limiting for security  
+- Email verification on signup  
+- Password reset via email  
