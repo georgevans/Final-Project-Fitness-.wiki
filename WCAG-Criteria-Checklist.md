@@ -33,3 +33,37 @@
 | 3.3.2 | Labels or Instructions | ✅ | All form labels associated via `for`/`id` including dynamic fields |
 | 3.3.7 | Redundant Entry | ✅ | No repeated data entry required within a session |
 | 4.1.2 | Name, Role, Value | ✅ | Modal has `role="dialog"`, `aria-modal`, focus moves to close button on open |
+
+# Colours
+
+When choosing the colour palette we considered readability and accessibility.The colours provide enough contrast between text and background elements, which helps ensure that the interface remains easy to read. Following WCAG accessibility recommendations means users can clearly see important elements such as buttons, headings, and navigation.Using darker colours like Charcoal for text and lighter colours like Toasted Almond for backgrounds helps improve visibility and overall usability.
+
+
+```css
+--toasted-almond: #EA8C55;
+--rosy-copper: #C75146;
+--brick-red: #AD2E24;
+--dark-wine: #81171B;
+--black-cherry: #540804;
+--charcoal: #3B3738;
+--accent-green: #6FA57A;
+--accent-green-hover: #5c8f67;
+
+--bg: #1a1517;
+--surface: #2a2224;
+--surface-raised: #332729;
+--text-primary: #f0e8e0;
+ --text-secondary: #a89890;
+ --border: rgba(234, 140, 85, 0.15);
+```
+
+```css
+Light mode:
+--bg: #f5f0eb;
+--surface: #ffffff;
+--surface-raised: #ede8e3;
+-text-primary: #1a1517;
+--text-secondary: #5a4f4a;
+--border: rgba(234, 140, 85, 0.3);
+```
+
