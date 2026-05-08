@@ -125,7 +125,7 @@ Issues Covered:
 * Decided to add a few more pages and work on minor changed to existing pages to relate more with user stories and our expectations
 * Roughly talked about presenting for the final demonstration- decided to present each section of the website as our users and explain from their point of view. This way we will try to cover all aspects of website and relate them back to user experience and different scenarios 
 
-##Team Meetings 7-14
+# Team Meetings 7-14
 Dates: 29/04/26 - 8/05/26
 
 Locations: Bragg 2.07, Laidlaw Library, Brotherton Library
