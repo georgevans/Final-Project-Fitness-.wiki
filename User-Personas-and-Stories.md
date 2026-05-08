@@ -219,3 +219,20 @@
 - Users can log out securely
 - Session is cleared properly
 - User is redirected to login screen 
+
+---
+
+## Sprint Goal 9: User Preferences & Settings
+**Acceptance Criteria**
+- Users can change distance units (km/miles)
+- Users can change duration format
+- Settings persist per user 
+
+---
+
+## Sprint Goal 10: Competition & Event Tracking
+**Acceptance Criteria**
+- Users can create competitions/events
+- Users can assign training plans to events
+- Users can set target dates
+- Progress tracked toward events
