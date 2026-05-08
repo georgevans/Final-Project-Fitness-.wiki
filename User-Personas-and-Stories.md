@@ -203,3 +203,11 @@
 **Acceptance Criteria**
 - Users complete onboarding survey (experience level)  
 - Advanced users gain access to more complex features (analytics, planning tools)  
+
+--- 
+
+## Sprint Goal 7: UI Personalisation
+**Acceptance Criteria**
+- Users can toggle light/dark mode
+- Preference is saved per user
+- UI updates globally across app
