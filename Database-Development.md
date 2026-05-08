@@ -147,5 +147,44 @@ Added a "Competitions" table which stores details of races and events a user has
 - **Bob** - "As a competitive athlete, I can log workouts and view progress so that I can analyse strengths and weaknesses". This gives Bob the ability to record his upcoming triathlon, then log his results time once completed to track and improve
 - **Mike** - "As an advanced lifter, I can compare past and recent sessions so that I can identify trends". Mike can use competition results to benchmark his performance over time.
 
+# Final Database 
+
+## Table breakdown
+- **Users** - Stores core account information for each user. Passwords stored as bcrypt hash, never plain text
+- **Workout** - Represents single workout session logged by user. 
+- **Exercise** - Stores individual exercises within a workout. Supports both cardio and weights via Type field
+- **ExerciseSet** - Stores individual sets for a weights exercise
+- **Cardio** - Stores cardio specfic data for an exercise. Duration, distance and calories recorded as well as type of cardio
+- **Programme** - Stores a named user's named training programme (whether custom or pre made)
+- **ProgrammeDay** - Stores planned activity for each day of the week within a programme.
+- **Competitions** - Stores races and events a user has entered or completed 
+- **Settings** - Stores user preferences for weight and distance units.
+
+## Referential integrity
+- All foreign keys reference their parent table's primary key which ensures no orphaned records exist
+- ON DELETE CASCADE is used on child tables so that deleting a parent automatically removes all related records which stops dangling data
+- ProgrammeDay has nullable foreign key to Workout. This is so that a user may link a workout to a completed day or simply complete it without logging a full workout
+- Users is the root of the foreign keys chain. This means all user data is tied to UserID so no issues occur with accidentally fetching another users information through linked records.
+
+## Security
+- Passwords are hashed using bcrypt before being stored which means the plain text password never touches the database
+- All queries use parametrised SQL statements using ```%s``` place holders. This prevents SQL injection attacks as it ensures user input is never added directly into query strings.
+- User data is scoped by UserID on every query. This means that when fetching workouts for example, the query always filters by the session's UserID which prevents one user accessing another user's data
+- The Settings table stores a createdat and updatedat timestamps which allow us to develop future auditing of changes to user preference
+
+## Normal form Assessment
+- 1NF: All tables have a primary key, all attributes are atomic values and there are no repeating groups which means the database is in first normal form
+- 2NF: All non key attributes are fully functionally dependent on the whole primary thus no partial dependencies exist since all tables use a single column key
+- 3NF: All non key attributes depend on the primary key and not on other attributes. We did originally have an issue with this where the unit preferences had to be moved out of the Workout table and into the Settings table to remove the transitive dependency on UserID
+- We also made some normalisation choices. One example of this is the separation of the Cardio and ExerciseSet from Exercise. This avoided nulls for inapplicable fields (because cardio exercises have no sets) and keeps each table focused.
+
+## Diagram
+
+
+
+## SQL
+
+## DB setup code
+
 # To add
 - ProgrammeDay table change (adding column for WorkoutID so that advanced users can log details for programme day entries)
