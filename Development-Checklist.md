@@ -1,65 +1,57 @@
-This is to ensure that we follow a standard when completing work.
+# Development Checklist
 
-There should already be a sprint goal for what you are trying to implement. 
+This ensures that we follow a consistent standard when completing work. There should already be a sprint goal or user story that is relevant to what you are trying to do.
 
-However if not create one
+---
 
-Checklist:
+## Checklist
 
-1. Select Sprint
+1. Select your sprint goal
+2. Create a branch — `git checkout -b feature/your-feature-name`
+3. Create a matching branch on Neon *(see Neon branching section below)*
+4. Create your `.env` file and add it to `.gitignore`
+5. Develop your feature following the coding standards in the wiki
+6. Write unit tests and run them with `pytest tests/` — if all pass, create a pull request
+7. Get someone else to review your pull request *(check tests and coding standards)* before merging to main
+8. Document any technical decisions on the wiki in the **Technical Decisions** file — especially ones that directly relate to the sprint goal
 
-2. Create Branch ```git checkout -b feature/your-feature-name```
+---
 
-3. Create branch on neon (check below section)
+## Editing Code
 
-4. Create .env file (add it to .gitignore)
+> **ALWAYS BRANCH — never commit directly to main.**
 
-5. Develop your feature. Make sure you use the coding standards in the wiki.
+---
 
-6. Write unit tests and use ```pytest tests/``` to run them. If all pass then create a pull request
+### Creating a Branch
 
-7. Get someone else to review your pull request (check tests and code standards) before merging to main
+1. Run `git checkout -b feature/your-feature-name`
+2. You should see orange text with the branch name at the end of your command line confirming the switch
+3. When the feature is done and tested, open a pull request to merge back to main
 
-8. Explain technical decisions on the wiki in the "Technical Decisions" file (especially ones that fit the sprint goal directly such as abstracting a certain feature for now)
-
-9. Done!
-
-## Editing Actual Code
-
-ALWAYS BRANCH!
-
-### Branching
-
-1. Run the git code ```git checkout -b feature/your-feature-name``` 
-2. You should see in the terminal a orange text with the branch name at the end of the command line
-3. When closing the branch (when the feature is done and tested) make a pull request.
+---
 
 ### Branching on Neon
 
-1. Navigate to branch option on left panel menu
-2. Click on create branch and then write the branch name you want in the entry
-3. Copy the connection string and put it in your .env file.(replace current conn string)
-4. Any changes you make to the db will now only apply to your branch
+1. Navigate to the **Branch** option on the left panel menu
+2. Click **Create Branch** and enter your branch name
+3. Copy the connection string and paste it into your `.env` file, replacing the current connection string
+4. Any database changes you make will now only apply to your branch and won't affect main
 
-### Create pull request
+---
 
-1. Click on pull requests tab on github repo
+### Creating a Pull Request
 
-2. swap compare branch with your branch
+**Via GitHub:**
 
-3. Click create new pull request
+1. Go to the **Pull Requests** tab on the GitHub repo
+2. Set the compare branch to your feature branch
+3. Click **Create New Pull Request**
+4. Get at least one teammate to approve it
+5. Merge to main once approved
 
-4. Get others to approve it
+**Via VS Code Source Control:**
 
-5. Merge to main
+![Screenshot](https://github.com/user-attachments/assets/61a94f8e-9aa8-4bec-b3d7-2a7eafabd9f9)
 
-**From source control**
-
-<img width="245" height="150" alt="Screenshot 2026-03-10 at 8 18 58 PM" src="https://github.com/user-attachments/assets/61a94f8e-9aa8-4bec-b3d7-2a7eafabd9f9" />
-
-Add title and description
-
-
-
-
-
+Add a title and description before submitting.
