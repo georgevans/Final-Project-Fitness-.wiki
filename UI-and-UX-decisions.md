@@ -2,7 +2,7 @@
 
 The UI and UX of this system were designed with a user centred approach, where all interface and interaction decisions were driven by the needs of our 5 core persona's; Alice, Cody, Bob, Jed and Mike. These personas were chose as they represent a wide range of experience levels and goals (both need to be catered for in our system).
 
-A key design goal was to ensure the system is accessible and intuitive for begineers, whilst still being able to support more advanced training and tracking requirements. This led to our focus being on simplicity and clarity, where users are only shown information relevant to the task they are performing. 
+A key design goal was to ensure the system is accessible and intuitive for beginners, whilst still being able to support more advanced training and tracking requirements. This led to our focus being on simplicity and clarity, where users are only shown information relevant to the task they are performing. 
 
 An example of this is for casual users such as Alice who require quick frictionless workout logging and easy-to-understand summaries of activity. Users like Bob and Mike require structured training plans, performance tracking and more detailed data input. The UI therefore prioritises workflows that scale in complexity depending on a user's intent. One example of this can be seen with the programmes feature, where in a programme is only added to the home screen if a user has set one up. This makes the UI simpler for users like Alice, whilst still offering the extra functionality associated with a structured training plan for users like Bob and Mike.
 
@@ -92,6 +92,7 @@ We chose a single navbar over a complex routing structure as it better suites no
 - **Alice (casual user)** - benefits from immediate access to logging 
 - **Cody (Beginner user)** - avoids confusion caused by multi-layered navigation structures
 - **Bob (Competitive athlete)** - needs fast switching between training, progress, and programme views
+- **Jed (Personal Trainer)** - Needs fast access to client data and performance history without navigating through other features he won't use
 
 ## Home page as central dashboard
 The home page was designed to be more of a hub than a static landing page. It shows a current training programme overview, list of logged workouts, search and filter functions for past workouts.
@@ -100,6 +101,7 @@ This supports users who need a quick snapshot of their training status.
 - **Bob** benefits from quickly reviewing programme progress
 - **Mike** can monitor training consistency 
 - **Alice** can immediately see a overview of activity 
+- **Jed** can quickly review a client workout history and performance data from the home page without needing to go digging through multiple screens and menus
 
 ## Workflow-based navigation
 
@@ -137,7 +139,7 @@ Key features:
 
 This reduces the cognitive load for beginners.
 
-### Users benefitted:
+### Users benefited:
 - **Cody** benefits from clear guidance and reduced confusion
 - **Alice** can log simple workouts quickly
 - **Mike and Bob** can input structured performance data
@@ -151,7 +153,7 @@ Key features:
 - Clear week based structure for workouts
 - Card-based display of programmes for easy selection, editing and removal
 
-### Users benefitted:
+### Users benefited:
 - **Cody** can follow structured plans without knowledge
 - **Bob and Mike** can manage and follow structured training schedules
 
@@ -183,6 +185,10 @@ Decisions:
 ```
 
 These decisions were made as they benefit users like **Mike and Jed** who are likely to be using the site for extended periods (checking data and progress). The consistent colours and theme also benefit users like **Alice and Cody** who can better understand the function of buttons due to clear colouring (like delete buttons being red, accept being green etc)
+
+## WCAG
+
+Full WCAG checklist can be found in the WCAG Criteria Checklist page. All colour combinations used in system were checked against WCAG AA contrast requirements.
 
 # Usability decisions
 
@@ -261,6 +267,10 @@ The calendar feature displays upcoming competitions, training programme days and
 - **Bob** benefits from immediately seeing competition dates relative to training plans, this makes preparation easier
 - **Mike** can quickly assess training volume and consistency over time through visual pattern recognition
 - **Alice** can see her workout streak or identify gaps without needing detailed analysis
+
+### Navigation bar usability test
+
+During our initial informal tests we found new users unfamiliar with the system, we found the navbar labels were not immediately clear in terms of where to find past workouts. The user navigated to Add workout when trying to find their workout history. In order to get around this we changed the home page to have section headers that clearly describe the function of the section. This directly benefits **Alice** and **Cody** as they are less likely to intuitively understand technical navigation labels. It also benefits **Jed** as he can quicker find client data without confusion.
 
 # Evaluation of design against user needs
 
