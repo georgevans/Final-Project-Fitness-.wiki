@@ -180,7 +180,7 @@ Added a "Competitions" table which stores details of races and events a user has
 
 ## Diagram
 
-<img width="300" alt="document_page-0002" src="https://github.com/user-attachments/assets/b458d515-62ad-482f-98fe-2c73a85ee2fe" />
+<img width="1000" alt="document_page-0002" src="https://github.com/user-attachments/assets/b458d515-62ad-482f-98fe-2c73a85ee2fe" />
 
 ## SQL
 
