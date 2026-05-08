@@ -211,3 +211,11 @@
 - Users can toggle light/dark mode
 - Preference is saved per user
 - UI updates globally across app
+
+--- 
+
+## Sprint Goal 8: Account & Session Management
+**Acceptance Criteria**
+- Users can log out securely
+- Session is cleared properly
+- User is redirected to login screen 
