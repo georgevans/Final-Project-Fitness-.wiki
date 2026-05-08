@@ -193,12 +193,14 @@ Key decisions:
 - Clear input fields and structured forms
 - Consistent navigation across pages
 
-### Users benefitted:
+### Users benefited:
 - Fast interaction for **Alice**
 - Reduced errors for **Cody**
 - Efficient workflows for **Jed**
 
 # Specific changes made during development and why they were made (both UI and UX)
+
+Initial wireframes are documented separately - see UI wireframes page. The final system is the result of multiple iterations from these intial sketches. Particularly iterations of the home page layout and the flow of logging a workout.
 
 ### Enhanced "Add workout" button visual design
 
