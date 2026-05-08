@@ -32,3 +32,8 @@
 - Every route checks if ```"userId" not in request.session``` before processing a request
 - This means unauthenticated users are redirected to login with an error messaging explaining why to avoid confusion
 - This also ensures no data is ever returned to an unauthenticated user regardless of the  route they are trying to access
+
+# Development security
+- We used .env files to secure our SECRET_KEY and DATABASE_URL. 
+- Having both hard coded in would be a major security risk as the database key could be leaked through the github repo.
+- Using a .env file that is referenced in the .gitignore file hides these secret values.
